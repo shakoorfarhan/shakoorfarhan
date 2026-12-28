@@ -1,4 +1,4 @@
-# Hi, I'm Farhan Shakoor
+# Hi, I'm Farhan
 
 I'm a full-stack developer with 5+ years of experience building web applications, from APIs and queues to the interfaces people use. I work mostly in TypeScript, Node.js, React and PHP (Symfony, Laravel), and I build backend services in Go and LLM tools in Python.
 
