@@ -35,5 +35,5 @@ I'm building three early-stage tools for US roofers and builders. The source is 
 
 ## Contact
 
-- Email: [farhanshakoor.work@gmail.com](mailto:farhanshakoor.work@gmail.com)
+- Email: [shakoor.farhan.dev@gmail.com](mailto:shakoor.farhan.dev@gmail.com)
 - LinkedIn: [farhan-shakoor](https://www.linkedin.com/in/farhan-shakoor)
